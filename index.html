@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>顧客の声から“本音”を掘り起こす！ AI共創ペルソナ設計ワークショップ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(0, 165, 170, 0.9) 0%, rgba(0, 132, 136, 0.85) 100%), url('https://placehold.co/1200x800/00a5aa/ffffff?text=Workshop+Image') no-repeat center center;
+            background-size: cover;
+        }
+        .step-card::before {
+            content: attr(data-step);
+            position: absolute;
+            top: -1.25rem;
+            left: -1.25rem;
+            width: 3rem;
+            height: 3rem;
+            background-color: #00A5AA;
+            color: white;
+            border-radius: 9999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.125rem;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-[#00A5AA]">AI共創ワークショップ</h1>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white py-24 sm:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <span class="bg-white/20 text-white text-sm font-bold px-4 py-1 rounded-full">商品開発・マーケティング担当者様向け</span>
+                <h2 class="text-4xl md:text-6xl font-bold mt-4 mb-6 leading-tight shadow-text">顧客の声、本当に“聞こえて”いますか？</h2>
+                <p class="text-lg md:text-xl mb-4 max-w-3xl mx-auto">SNS・口コミのリアルな声を起点に、AIと顧客像を共創する</p>
+                <p class="text-2xl md:text-3xl font-bold">新次元のペルソナ設計ワークショップ</p>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">こんなお悩み、ありませんか？</h3>
+                    <p class="text-gray-600">顧客理解の「壁」が、事業成長のブレーキになっているかもしれません。</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Problem Card 1 -->
+                    <div class="bg-gray-100 p-6 rounded-lg text-center">
+                        <svg class="w-12 h-12 text-[#00A5AA] mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h4 class="font-bold text-lg mb-2">顧客像が曖昧</h4>
+                        <p class="text-gray-600 text-sm">ターゲットの顔が見えず、施策が空振りしがちだ。</p>
+                    </div>
+                    <!-- Problem Card 2 -->
+                    <div class="bg-gray-100 p-6 rounded-lg text-center">
+                         <svg class="w-12 h-12 text-[#00A5AA] mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a2 2 0 01-2-2V7a2 2 0 012-2h2.586a1 1 0 01.707.293l2.414 2.414a1 1 0 01.293.707V8z"></path></svg>
+                        <h4 class="font-bold text-lg mb-2">本音が見えない</h4>
+                        <p class="text-gray-600 text-sm">アンケート結果だけでは、インサイトに辿り着けない。</p>
+                    </div>
+                    <!-- Problem Card 3 -->
+                    <div class="bg-gray-100 p-6 rounded-lg text-center">
+                        <svg class="w-12 h-12 text-[#00A5AA] mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                        <h4 class="font-bold text-lg mb-2">アイデアが枯渇</h4>
+                        <p class="text-gray-600 text-sm">既存の発想の枠を超えられず、新企画が生まれない。</p>
+                    </div>
+                    <!-- Problem Card 4 -->
+                    <div class="bg-gray-100 p-6 rounded-lg text-center">
+                        <svg class="w-12 h-12 text-[#00A5AA] mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        <h4 class="font-bold text-lg mb-2">チームで認識がズレ</h4>
+                        <p class="text-gray-600 text-sm">メンバー間で顧客理解度が異なり、議論が噛み合わない。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- New Appeal Section -->
+        <section class="py-16 sm:py-24 bg-[#F6F5FA]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">AIが可能にする、<span class="text-[#00A5AA]">次世代のペルソナ設計</span></h3>
+                    <p class="text-gray-600 max-w-3xl mx-auto">本ワークショップならではの体験が、貴社の顧客理解を加速させます。</p>
+                </div>
+                <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="bg-white p-8 rounded-lg flex items-start space-x-6 shadow-md">
+                        <div class="flex-shrink-0">
+                             <svg class="w-16 h-16 text-[#00A5AA]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">午前と午後が繋がる「対話型」アイディエーション</h4>
+                            <p class="text-gray-600">午前にチームで作り上げたペルソナが、午後にはAIとして目の前に。リアルタイムで対話しながら、商品への本音や新たなニーズを深掘り。仮説検証のサイクルを圧倒的な速さで回せます。</p>
+                        </div>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="bg-white p-8 rounded-lg flex items-start space-x-6 shadow-md">
+                        <div class="flex-shrink-0">
+                           <svg class="w-16 h-16 text-[#00A5AA]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8-4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">データに基づいた「リアルな」ペルソナ像</h4>
+                            <p class="text-gray-600">感覚的な人物像で終わらせません。統計情報と弊社独自の技術に基づく追加学習により、客観的データに裏付けされた、血の通ったリアルなペルソナを設計できます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution / Workshop Merits -->
+        <section class="py-16 sm:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                     <span class="text-[#008488] font-bold">その課題、このワークショップで解決できます！</span>
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">本ワークショップで得られる<span class="text-[#00A5AA]">4つの効果</span></h3>
+                </div>
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- Merit Item -->
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 text-[#00A5AA] rounded-full flex items-center justify-center font-bold text-xl">1</div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">ターゲット像の解像度が劇的に向上</h4>
+                            <p class="text-gray-600">顧客の価値観・課題・行動パターンを多角的に把握し、リアルな利用者像を鮮明に描けます。</p>
+                        </div>
+                    </div>
+                     <!-- Merit Item -->
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 text-[#00A5AA] rounded-full flex items-center justify-center font-bold text-xl">2</div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">マーケティング・商品企画の精度が向上</h4>
+                            <p class="text-gray-600">顧客の“本音”に基づいた意思決定が可能になり、施策のヒット率を高めます。</p>
+                        </div>
+                    </div>
+                     <!-- Merit Item -->
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 text-[#00A5AA] rounded-full flex items-center justify-center font-bold text-xl">3</div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">AIとの対話で、新たなインサイトを獲得</h4>
+                            <p class="text-gray-600">従来の調査では得られなかった深層ニーズや意外な視点を、AIペルソナが引き出してくれます。</p>
+                        </div>
+                    </div>
+                     <!-- Merit Item -->
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 text-[#00A5AA] rounded-full flex items-center justify-center font-bold text-xl">4</div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">次世代のペルソナマーケティングツールを１日で効果的に利用できる</h4>
+                            <p class="text-gray-600">ペルソナ設計からアイディエーションまで、一連の流れを体系的に学び、すぐに実務で活かせます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Overview -->
+        <section class="py-16 sm:py-24 bg-[#F6F5FA]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">ワークショップの流れ</h3>
+                    <p class="text-gray-600 max-w-2xl mx-auto">手を動かし、チームで議論し、AIと対話する。濃密な1日のプログラムです。</p>
+                </div>
+
+                <div class="relative max-w-2xl mx-auto">
+                    <!-- Vertical Timeline -->
+                    <div class="absolute left-6 top-0 w-1 h-full bg-teal-200 transform -translate-x-1/2"></div>
+                    
+                    <div class="space-y-12">
+                        
+                        <!-- Step 1 -->
+                        <div class="relative">
+                            <div class="absolute top-0 left-6 w-12 h-12 bg-[#00A5AA] rounded-full flex items-center justify-center text-white font-bold text-xl border-4 border-[#F6F5FA] transform -translate-x-1/2 shadow-lg">1</div>
+                            <div class="ml-20 p-6 bg-white rounded-lg shadow-md">
+                                <p class="text-[#00A5AA] font-bold">AM 10:00-10:30 (30min)</p>
+                                <h4 class="text-xl font-bold mt-2 mb-2">導入：個別リサーチタイム</h4>
+                                <p class="text-gray-600">SNSや口コミを検索し、顧客のリアルな声に触れます。「どんな人が？」「どんな価値観？」など、生きた情報を収集します。</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="relative">
+                            <div class="absolute top-0 left-6 w-12 h-12 bg-[#00A5AA] rounded-full flex items-center justify-center text-white font-bold text-xl border-4 border-[#F6F5FA] transform -translate-x-1/2 shadow-lg">2</div>
+                            <div class="ml-20 p-6 bg-white rounded-lg shadow-md">
+                                <p class="text-[#00A5AA] font-bold">AM 10:30-11:15 (45min)</p>
+                                <h4 class="text-xl font-bold mt-2 mb-2">特徴抽出ワーク</h4>
+                                <p class="text-gray-600">ポストイットを使い、集めた情報を「悩み」「価値観」などの項目で分類・グルーピング。顧客像の輪郭を可視化します。</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="relative">
+                            <div class="absolute top-0 left-6 w-12 h-12 bg-[#00A5AA] rounded-full flex items-center justify-center text-white font-bold text-xl border-4 border-[#F6F5FA] transform -translate-x-1/2 shadow-lg">3</div>
+                            <div class="ml-20 p-6 bg-white rounded-lg shadow-md">
+                                <p class="text-[#00A5AA] font-bold">AM 11:15-12:00 (45min)</p>
+                                <h4 class="text-xl font-bold mt-2 mb-2">ペルソナプロフィール作成ワーク</h4>
+                                <p class="text-gray-600">抽出した特徴を基に、チームで一人の代表的な顧客像（ペルソナ）を具体的に設計。プロフィールを完成させます。</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="relative">
+                            <div class="absolute top-0 left-6 w-12 h-12 bg-[#00A5AA] rounded-full flex items-center justify-center text-white font-bold text-xl border-4 border-[#F6F5FA] transform -translate-x-1/2 shadow-lg">4</div>
+                            <div class="ml-20 p-6 bg-white rounded-lg shadow-md">
+                                <p class="text-[#00A5AA] font-bold">LUNCH TIME</p>
+                                <h4 class="text-xl font-bold mt-2 mb-2">ペルソナ像のデータ分析・AI化</h4>
+                                <p class="text-gray-600">皆さまが作成したペルソナプロフィールに基づき、事務局が生活者統計データを追加学習した対話型ペルソナを作成、午後の対話に備えます。</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="relative">
+                            <div class="absolute top-0 left-6 w-12 h-12 bg-[#00A5AA] rounded-full flex items-center justify-center text-white font-bold text-xl border-4 border-[#F6F5FA] transform -translate-x-1/2 shadow-lg">5</div>
+                            <div class="ml-20 p-6 bg-white rounded-lg shadow-md">
+                                <p class="text-[#00A5AA] font-bold">PM 13:00-15:00 (120min)</p>
+                                <h4 class="text-xl font-bold mt-2 mb-2">AI対話アイディエーション</h4>
+                                <p class="text-gray-600">AIになったペルソナとチャットで対話！商品への本音や改善点、新しいニーズを深掘りし、企画の種を見つけ出します。</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!-- Features Section -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">このワークショップだけの<span class="text-[#00A5AA]">3つの特長</span></h3>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <div class="flex justify-center items-center mb-4 w-20 h-20 rounded-full bg-teal-100 mx-auto">
+                             <svg class="w-10 h-10 text-[#00A5AA]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v.01"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">リアルな顧客の声が起点</h4>
+                        <p class="text-gray-600">机上の空論ではない、SNSや口コミの一次情報から始める超実践的アプローチです。</p>
+                    </div>
+                    <div>
+                        <div class="flex justify-center items-center mb-4 w-20 h-20 rounded-full bg-teal-100 mx-auto">
+                            <svg class="w-10 h-10 text-[#00A5AA]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">チームでの共創体験</h4>
+                        <p class="text-gray-600">個人ワークで終わらせず、チームで議論しアウトプットを出すプロセスを重視します。</p>
+                    </div>
+                    <div>
+                        <div class="flex justify-center items-center mb-4 w-20 h-20 rounded-full bg-teal-100 mx-auto">
+                             <svg class="w-10 h-10 text-[#00A5AA]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M12 19a7 7 0 100-14 7 7 0 000 14z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">AIによるインサイト抽出</h4>
+                        <p class="text-gray-600">自ら作ったペルソナとAIで対話する、他にはない最先端の体験ができます。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Custom Plan Section -->
+    <section class="py-16 sm:py-24 bg-[#F6F5FA]">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">こんな課題があればご相談ください</h3>
+            <p class="text-gray-600 max-w-3xl mx-auto mb-12">貴社専用のプランをご提案いたします</p>
+            
+            <div class="max-w-3xl mx-auto space-y-4 mb-12 text-left">
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-teal-400">
+                    <h4 class="font-bold text-gray-800">現在の商品のターゲット像を明確化したい</h4>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-teal-400">
+                    <h4 class="font-bold text-gray-800">顧客視点で新商品やサービスを開発したい</h4>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-teal-400">
+                    <h4 class="font-bold text-gray-800">普段見落としがちな生活者の声をもとに商品・サービスの改善点を発見したい</h4>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-teal-400">
+                    <h4 class="font-bold text-gray-800">社内の定量・定性調査データを活用したいが、うまく活かせていない</h4>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-teal-400">
+                    <h4 class="font-bold text-gray-800">マーケティング施策のターゲット設定やコンセプト検証を効率化したい</h4>
+                </div>
+            </div>
+
+            <a href="#" class="inline-block bg-[#00A5AA] text-white font-bold py-4 px-10 rounded-full text-lg hover:bg-[#008488] transition duration-300 shadow-lg transform hover:scale-105">
+                まずは無料で相談する
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center text-sm">
+            <p>&copy; 2025 AI Co-creation Workshop. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+
+
+
+
+
